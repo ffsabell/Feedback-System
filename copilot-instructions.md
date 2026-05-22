@@ -1,0 +1,8 @@
+- [x] Project requirements clarified: Java Spring Boot feedback system with MySQL, Thymeleaf, and VS Code.
+- [x] Project scaffolded: All main folders and starter files created.
+- [ ] Customize the project: Add business logic, security, and service layer as needed.
+- [ ] Install required extensions: User to verify Java and Spring Boot extensions in VS Code.
+- [ ] Compile the project: Run `mvn spring-boot:run` after updating application.properties with your MySQL password.
+- [ ] Create and run task: Add VS Code tasks if needed.
+- [ ] Launch the project: Access http://localhost:8080 after running.
+- [ ] Ensure documentation is complete: Add README.md and update copilot-instructions.md as needed.
